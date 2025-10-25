@@ -1,0 +1,65 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1;     
+}
+.dropdown-menu {
+    max-height: 250px;
+    overflow-y: auto;
+}
+.hero {
+    background-image: url(../img/hero_background.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 300px 100px;
+}
+.loader {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: inline-block;
+  border-top: 4px solid #000;
+  border-right: 4px solid transparent;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+  display: block;
+  margin: auto;
+}
+.loader::after {
+  content: '';  
+  box-sizing: border-box;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border-bottom: 4px solid #5a5757;
+  border-left: 4px solid transparent;
+}
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+} 
+.card-text {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.card-title {
+    height: 30px;
+}
+.products a {
+    color: #000;
+}
+.category-section a {
+    color: #000;
+}
+.footer {
+    color: #fff;
+    background-color: #242222;
+}
